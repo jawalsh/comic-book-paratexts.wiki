@@ -6,6 +6,12 @@
 - site: <https://comics.indiana.edu/cbp/>
 - repository: <https://github.com/jawalsh/comic-book-paratexts>
 
+## Digital Comics Collections
+* [Digital Comic Museum](http://digitalcomicmuseum.com/) (DCM)
+* [Comic Book +](https://comicbookplus.com)
+* [Internet Archive](http://archive.org)
+* [Comics for All](https://comicsforall269084760.wordpress.com)
+
 # 2023-09-27
 ## For next week
 - Add metadata for your items to a **copy** of [comic-book-paratexts-metadata.csv](https://github.com/jawalsh/comic-book-paratexts/blob/main/_data/comic-book-paratexts-metadata.csv) in a Google Sheets document.
