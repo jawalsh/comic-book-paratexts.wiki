@@ -12,6 +12,17 @@
 * [Internet Archive](http://archive.org)
 * [Comics for All](https://comicsforall269084760.wordpress.com)
 
+## ID Blocks
+- **victor** cbp\_300 - cbp\_399
+- **brandon** cbp\_400 - cbp\_499
+
+# 2023-10-25
+- Victor will share metadata and files with Evan
+- Brandon will add metadata to spreadsheet and organize files for sharing next week
+- Evan will create master list of paratext types from Genette and map our CBP paratext types to Genette’s
+
+
+
 # 2023-09-27
 ## For next week
 - Add metadata for your items to a **copy** of [comic-book-paratexts-metadata.csv](https://github.com/jawalsh/comic-book-paratexts/blob/main/_data/comic-book-paratexts-metadata.csv) in a Google Sheets document.
