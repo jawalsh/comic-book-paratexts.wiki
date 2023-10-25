@@ -6,6 +6,9 @@
 - site: <https://comics.indiana.edu/cbp/>
 - repository: <https://github.com/jawalsh/comic-book-paratexts>
 
+## Metadata Instructions (metadata profile)
+- <https://github.com/jawalsh/comic-book-paratexts/blob/main/docs/cbp-metadata-profile.md>
+
 ## Digital Comics Collections
 * [Digital Comic Museum](http://digitalcomicmuseum.com/) (DCM)
 * [Comic Book +](https://comicbookplus.com)
