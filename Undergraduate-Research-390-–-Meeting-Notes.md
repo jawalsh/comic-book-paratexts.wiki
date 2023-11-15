@@ -30,7 +30,7 @@
     - <https://comicbookplus.com/?dlid=16777>
 - For next meeting after Thanksgiving: 
   - **Keep adding paratexts, ideally 20 or more each for Victor and Brandon.**
-  - Try building your personal CollectionBuilder site local with Ruby and Jekyll. See:
+  - Try building your personal CollectionBuilder site locally with Ruby and Jekyll. See:
     - <https://collectionbuilder.github.io/cb-docs/docs/software/>
     - <https://collectionbuilder.github.io/cb-docs/docs/deploy/build/>
   - Draft "research agreement"
