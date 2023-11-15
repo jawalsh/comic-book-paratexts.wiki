@@ -19,7 +19,7 @@
 - **victor** cbp\_300 - cbp\_399, cbp\_700 - cbp\_899
 - **brandon** cbp\_400 - cbp\_699
 
-#2023-11-15
+# 2023-11-15
 - Provided new ID number ranges to Victor and Brandon
 - Two new metadata fields:
   - **image_source**: The site where images are from. Value options include:
@@ -28,6 +28,7 @@
     - Digital Comic Museum
   - **image_source_link**: URL to main page for the issue on Comic Book Plus or Digital Comic Museum. For example:
     - <https://comicbookplus.com/?dlid=16777>
+- For next meeting after Thanksgiving: **Keep adding paratexts, ideally 20 or more each for Victor and Brandon.**
 # 2023-10-25
 - Victor will share metadata and files with Evan
 - Brandon will add metadata to spreadsheet and organize files for sharing next week
