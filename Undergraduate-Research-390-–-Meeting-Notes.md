@@ -28,7 +28,12 @@
     - Digital Comic Museum
   - **image_source_link**: URL to main page for the issue on Comic Book Plus or Digital Comic Museum. For example:
     - <https://comicbookplus.com/?dlid=16777>
-- For next meeting after Thanksgiving: **Keep adding paratexts, ideally 20 or more each for Victor and Brandon.**
+- For next meeting after Thanksgiving: 
+  - **Keep adding paratexts, ideally 20 or more each for Victor and Brandon.**
+  - Try building your personal CollectionBuilder site local with Ruby and Jekyll. See:
+    - <https://collectionbuilder.github.io/cb-docs/docs/software/>
+    - <https://collectionbuilder.github.io/cb-docs/docs/deploy/build/>
+  - Draft "research agreement"
 # 2023-10-25
 - Victor will share metadata and files with Evan
 - Brandon will add metadata to spreadsheet and organize files for sharing next week
